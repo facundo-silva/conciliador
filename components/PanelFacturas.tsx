@@ -22,10 +22,10 @@ export default function PanelFacturas() {
 
   return (
     <>
-      <div className="mt-6 flex gap-4">
-        <Resumen titulo="Total" monto={calcularTotal(facturas)} />
-        <Resumen titulo="Pendiente de cobro" monto={calcularTotal(pendientes)} />
-      </div>
+      <Resumen
+        total={calcularTotal(facturas)}
+        pendiente={calcularTotal(pendientes)}
+      />
 
       <div className="mt-6 space-y-3">
         {facturas.map((factura) => (
